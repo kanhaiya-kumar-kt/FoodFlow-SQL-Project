@@ -22,4 +22,4 @@ FoodFlow is a SQL-based restaurant management system.
 - Payments
 
 ## Author
-Your Name
+Kanhaiya
